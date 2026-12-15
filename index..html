@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <title>VEXORIUM | DayZ Livonia PvP</title>
+  <meta name="description" content="Official VEXORIUM DayZ Livonia PvP server website.">
+  <style>
+    :root{--bg:#0c100d;--panel:#151b16;--muted:#aab3a7;--green:#9bc56a;--line:#2b352b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f3f5ef;font-family:Inter,Segoe UI,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#0c100de8;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:900;letter-spacing:3px;font-size:1.35rem}.brand span{color:var(--green)}
+    .navlinks{display:flex;gap:26px;color:#c5cec2;font-size:.95rem}.navlinks a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:8px;background:var(--green);color:#11170d;font-weight:800;border:1px solid var(--green);transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:transparent;color:#f3f5ef;border-color:#53604e}
+    .hero{min-height:610px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 30%,#52633a55,transparent 35%),linear-gradient(120deg,#0c100d 25%,#182019 75%,#0c100d)}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c100d 0%,#0c100dcc 48%,transparent 100%);pointer-events:none}
+    .hero-content{position:relative;z-index:1;max-width:720px;padding:90px 0}
+    .eyebrow{color:var(--green);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(3.2rem,9vw,6.8rem);line-height:.92;letter-spacing:-4px;margin:20px 0}
+    h1 span{color:var(--green)}.lead{font-size:1.2rem;line-height:1.7;color:#c4cdc2;max-width:610px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.status{display:inline-flex;gap:9px;align-items:center;margin-top:28px;color:#c4cdc2;font-size:.9rem}
+    .dot{width:9px;height:9px;background:#9bc56a;border-radius:50%;box-shadow:0 0 14px #9bc56a}
+    section{padding:82px 0}.section-title{font-size:2.2rem;margin:0 0 12px}.sub{color:var(--muted);line-height:1.7;max-width:700px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+    .card .icon{font-size:1.7rem}.card h3{margin:14px 0 8px}.card p{color:var(--muted);line-height:1.65;margin:0}
+    .server{background:linear-gradient(135deg,#182119,#101510);border:1px solid #354333;border-radius:16px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:30px}
+    .server small{color:var(--green);letter-spacing:2px;font-weight:800}.server h3{font-size:1.8rem;margin:10px 0}.server p{color:var(--muted);margin:0}
+    .rules{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}.rule{padding:18px;border:1px solid var(--line);border-radius:10px;background:#111611;color:#d9e0d6}
+    .rule b{color:var(--green);margin-right:10px}
+    .join{text-align:center;background:radial-gradient(ellipse at center,#40533133,transparent 60%);padding:100px 0}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:#8f9a8d;font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{display:none}.grid{grid-template-columns:1fr}.server{align-items:flex-start;flex-direction:column}.rules{grid-template-columns:1fr}section{padding:60px 0}.hero{min-height:560px}h1{letter-spacing:-2px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#">VEXO<span>RIUM</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#features">Features</a><a href="#rules">Rules</a><a href="#join">Join</a></div>
+  <a class="btn" href="#join">PLAY NOW</a>
+</nav></header>
+<main>
+  <section class="hero"><div class="wrap hero-content">
+    <div class="eyebrow">DayZ • Livonia • PvP</div>
+    <h1>WELCOME TO<br><span>VEXORIUM</span></h1>
+    <p class="lead">Survive the wilderness. Trust nobody. Fight for every resource. VEXORIUM is your place for intense Livonia PvP and memorable encounters.</p>
+    <div class="actions"><a class="btn" href="#join">JOIN THE SERVER</a><a class="btn secondary" href="#rules">READ THE RULES</a></div>
+    <div class="status"><span class="dot"></span> Community server • Livonia • PvP</div>
+  </div></section>
+  <section id="about"><div class="wrap">
+    <div class="eyebrow">The experience</div><h2 class="section-title">Survive. Explore. Dominate.</h2>
+    <p class="sub">Welcome to the official VEXORIUM website. Gear up, explore Livonia, build your story and make your mark in a dangerous world. Keep an eye on our community channels for announcements and server updates.</p>
+    <div class="grid" id="features">
+      <article class="card"><div class="icon">☠</div><h3>Competitive PvP</h3><p>Every encounter matters. Stay alert, make smart decisions and be ready to defend your loot.</p></article>
+      <article class="card"><div class="icon">🌲</div><h3>Livonia</h3><p>Explore forests, towns and military locations across the unforgiving Livonia landscape.</p></article>
+      <article class="card"><div class="icon">🤝</div><h3>Community</h3><p>Meet other survivors, follow announcements and become part of the VEXORIUM community.</p></article>
+    </div>
+  </div></section>
+  <section><div class="wrap"><div class="eyebrow">Server information</div><h2 class="section-title">Your next adventure starts here.</h2>
+    <div class="server" id="server-details"><div><small>VEXORIUM • DAYZ LIVONIA PvP</small><h3>Ready to enter the zone?</h3><p>IP: 37.114.51.51:25911</p><p>Livonia • PvP • EU • Vanilla • 1PP</p></div><a class="btn secondary" href="#join">SERVER DETAILS</a></div>
+  </div></section>
+  <section id="rules"><div class="wrap"><div class="eyebrow">Play fair</div><h2 class="section-title">Survivor rules</h2><p class="sub">A few basics to keep the community enjoyable for everyone.</p>
+    <div class="rules"><div class="rule"><b>01</b> Respect other players and staff.</div><div class="rule"><b>02</b> No cheating, exploits or malicious hacks.</div><div class="rule"><b>03</b> Do not harass or threaten other players.</div><div class="rule"><b>04</b> Follow server-specific rules and staff instructions.</div></div>
+  </div></section>
+  <section class="join" id="join"><div class="wrap"><div class="eyebrow">Join the survivors</div><h2 class="section-title">SEE YOU IN LIVONIA.</h2><p class="sub" style="margin:0 auto 28px">Connect to the server and become part of VEXORIUM.</p>
+    <div class="actions" style="justify-content:center"><a class="btn" href="#" onclick="alert('Server details');return false;">SERVER DETAILS</a><a class="btn secondary" href="https://www.dayz.com/">GET DAYZ</a></div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> VEXORIUM. All rights reserved.</span><span>Unofficial community website for a DayZ server.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
