@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <title>VEXORIUM | DayZ Livonia PvP Server & Official Discord</title>
+  <meta name="description" content="Join VEXORIUM, a DayZ Livonia PvP server in the EU. Visit our official Discord for community updates, announcements, server information and events.">
+  <style>
+    :root{--bg:#0b100c;--panel:#141c15;--panel2:#19231a;--muted:#aab5a8;--green:#a4d16e;--line:#2c3a2d;--white:#f4f6f0}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Segoe UI,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#0b100cf2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{font-size:1rem;font-weight:900;letter-spacing:2.4px;white-space:nowrap}.brand span{color:var(--green)}
+    .navlinks{display:flex;gap:22px;color:#c5cec2;font-size:.9rem}.navlinks a:hover{color:var(--green)}
+    .top-status{display:flex;align-items:center;gap:10px;padding:10px 13px;border:1px solid #46583f;border-radius:9px;background:#172117;font-size:.78rem;font-weight:800;letter-spacing:1px;white-space:nowrap}
+    .pulse{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:8px;background:var(--green);color:#10170d;font-weight:900;border:1px solid var(--green);transition:.2s;cursor:pointer}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:transparent;color:var(--white);border-color:#53634e}
+    .hero{position:relative;overflow:hidden;padding:58px 0 64px;background:radial-gradient(ellipse at 78% 25%,#526b3a55,transparent 38%),linear-gradient(120deg,#0b100c 15%,#172219 75%,#0b100c)}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b100c 0%,#0b100cc9 52%,transparent 100%);pointer-events:none}
+    .hero-content{position:relative;z-index:1;max-width:900px}.eyebrow{color:var(--green);font-weight:900;letter-spacing:3px;text-transform:uppercase;font-size:.76rem}
+    .hero h1{font-size:1.35rem;line-height:1.3;letter-spacing:.2px;margin:0 0 20px;font-weight:800}
+    .lead{font-size:1.12rem;line-height:1.8;color:#c4cec1;max-width:690px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .hero-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;color:#c4cec1;font-size:.9rem}.hero-meta span{display:flex;align-items:center;gap:7px}
+    section{padding:76px 0}.section-title{font-size:2rem;margin:0 0 12px}.sub{color:var(--muted);line-height:1.75;max-width:760px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:24px}
+    .card h3{margin:0 0 10px}.card p,.card li{color:var(--muted);line-height:1.65}.card ul{margin:0;padding-left:19px}.icon{font-size:1.5rem;margin-bottom:12px}
+    .server-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:28px}.server-box{background:linear-gradient(135deg,#19251a,#111811);border:1px solid #3b4b37;border-radius:14px;padding:28px}
+    .server-box h3{font-size:1.5rem;margin:8px 0 18px}.server-box p{color:var(--muted);line-height:1.8;margin:0}.server-box strong{color:var(--white)}
+    .copy-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:13px}.copy-label{min-width:145px;color:#c4cec1;font-size:.88rem;font-weight:700}.copy-row code{overflow-wrap:anywhere}.copy-row code{padding:10px 13px;border-radius:7px;background:#0b100c;border:1px solid var(--line);color:var(--green);font-size:1rem}
+    .mini-btn{padding:10px 14px;border:1px solid #53634e;background:transparent;color:var(--white);border-radius:7px;font-weight:800;cursor:pointer}
+    .rules{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:28px}.rule{padding:17px;border:1px solid var(--line);border-radius:9px;background:#111811;color:#d9e1d6}.rule b{color:var(--green);margin-right:10px}
+    .schedule{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:25px;margin-top:26px}.times{color:var(--green);font-weight:900;line-height:1.9}
+    .join{text-align:center;background:radial-gradient(ellipse at center,#40533133,transparent 60%);padding:86px 0}.join .sub{margin:0 auto 24px}
+    footer{border-top:1px solid var(--line);padding:26px 0;color:#8f9a8d;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:820px){.navlinks{display:none}.grid{grid-template-columns:1fr 1fr}.server-layout{grid-template-columns:1fr}}
+    @media(max-width:560px){nav{min-height:68px}.brand{font-size:.82rem;letter-spacing:1.5px}.top-status{font-size:.65rem;padding:8px}.hero{padding:42px 0}.grid,.rules{grid-template-columns:1fr}section{padding:58px 0}.hero h1{font-size:1.15rem}.copy-label{min-width:100%}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#top">welcome to <span>vexorium</span></a>
+  <div class="navlinks"><a href="#server">Server</a><a href="#features">Features</a><a href="#rules">Rules</a><a href="#schedule">Restarts</a><a href="#discord">Discord</a></div>
+  <a class="top-status" href="https://hivelauncher.com/server/37.114.51.51%3A25582" target="_blank" rel="noopener noreferrer"><span class="pulse"></span> LIVE SERVER STATUS ↗</a>
+</nav></header>
+<main id="top">
+  <section class="hero"><div class="wrap hero-content">
+    <h1>Server Information</h1>
+    <div class="server-box">
+      <div class="eyebrow">VEXORIUM • LIVONIA • PVP • EU • VANILLA 1PP</div>
+      <div class="copy-row"><span class="copy-label">IP Game Port</span><code>37.114.51.51:25582</code><button class="mini-btn" onclick="copyText('37.114.51.51:25582',this)">COPY</button></div>
+      <div class="copy-row"><span class="copy-label">IP Query Port</span><code>37.114.51.51:25911</code><button class="mini-btn" onclick="copyText('37.114.51.51:25911',this)">COPY</button></div>
+      <div class="copy-row"><span class="copy-label">Server Name</span><code>VEXORIUM | LIVONIA | PVP | EU | VANILLA 1PP</code><button class="mini-btn" onclick="copyText('VEXORIUM | LIVONIA | PVP | EU | VANILLA 1PP',this)">COPY</button></div>
+      <div class="actions"><a class="btn secondary" href="https://discord.gg/YBSVsaE2Vp" target="_blank" rel="noopener noreferrer">JOIN DISCORD</a></div>
+      <p class="sub" style="margin:18px 0 0">Max players: 80 • Map: Livonia • Perspective: 1PP</p>
+    </div>
+  </div></section>
+
+  <section id="server"><div class="wrap"><div class="eyebrow">Server details</div><h2 class="section-title">Server Information</h2><p class="sub">Maximum capacity: 80 players. Use the copy buttons above for connection details and server name.</p>
+  </div></section>
+
+  <section id="features"><div class="wrap"><div class="eyebrow">What awaits you</div><h2 class="section-title">Server Features</h2><div class="grid">
+    <article class="card"><div class="icon">⚡</div><h3>Unlimited Stamina</h3><p>Move freely and stay ready for the next fight.</p></article>
+    <article class="card"><div class="icon">🎯</div><h3>1PP Only</h3><p>First-person gameplay for a more immersive PvP experience.</p></article>
+    <article class="card"><div class="icon">🔭</div><h3>AWM .338 Lapua</h3><p>Special weapon access in the bunker.</p></article>
+    <article class="card"><div class="icon">📦</div><h3>MMG Storage</h3><p>Expanded storage options for your gear and supplies.</p></article>
+    <article class="card"><div class="icon">🧱</div><h3>BVB Building</h3><p>Build and secure your base across Livonia.</p></article>
+    <article class="card"><div class="icon">🔍</div><h3>Advanced Weapon Scopes</h3><p>More ways to equip your weapons for long-range encounters.</p></article>
+  </div></div></section>
+
+  <section id="rules"><div class="wrap"><div class="eyebrow">Play fair • Fight hard</div><h2 class="section-title">Server Rules</h2><p class="sub">Respect the community and help keep the server fair for everyone.</p>
+    <div class="rules"><div class="rule"><b>01</b> PvP is part of the experience. Respect server safe zones and event rules.</div><div class="rule"><b>02</b> Raiding must follow the server's published raid rules and allowed raid times.</div><div class="rule"><b>03</b> Respect other players and staff. Harassment and threats are not allowed.</div><div class="rule"><b>04</b> Cheating, hacks, exploits and abuse of bugs are strictly forbidden.</div></div>
+  </div></section>
+
+  <section id="schedule"><div class="wrap"><div class="eyebrow">Stay informed</div><h2 class="section-title">Wipe & Restart Schedule</h2><div class="schedule"><div><h3>Server restarts every 3 hours</h3><p class="sub">Regular restarts help maintain server performance. Join Discord for announcements about wipes and schedule changes.</p></div><div class="times">00:00 • 03:00 • 06:00 • 09:00<br>12:00 • 15:00 • 18:00 • 21:00</div></div></div></section>
+
+  <section class="join" id="discord"><div class="wrap"><div class="eyebrow">Join the community</div><h2 class="section-title">See you in Livonia.</h2><p class="sub">Join the VEXORIUM Discord for community updates, announcements and server information.</p><div class="actions" style="justify-content:center"><a class="btn secondary" href="https://discord.gg/YBSVsaE2Vp" target="_blank" rel="noopener noreferrer">JOIN DISCORD</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> VEXORIUM. All rights reserved.</span><span>DayZ • Livonia • PvP • EU • 1PP</span></div></footer>
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  function copyText(value,button){const original=button.textContent;const done=()=>{button.textContent='COPIED!';setTimeout(()=>button.textContent=original,1600)};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(value).then(done).catch(()=>fallbackCopy(value,done));}else{fallbackCopy(value,done);}}
+  function fallbackCopy(value,done){const field=document.createElement('textarea');field.value=value;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();try{document.execCommand('copy');done();}catch(e){alert('Copy this: '+value);}field.remove();}
+</script>
+</body></html>
